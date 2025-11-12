@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 150 30% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 15%;
+    --primary: 150 65% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 25% 95%;
+    --secondary-foreground: 150 30% 15%;
+    --muted: 150 15% 95%;
+    --muted-foreground: 150 10% 45%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 20% 88%;
+    --input: 150 20% 88%;
+    --ring: 150 65% 45%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 150 30% 15%;
+    --sidebar-primary: 150 65% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 25% 95%;
+    --sidebar-accent-foreground: 150 30% 15%;
+    --sidebar-border: 150 20% 88%;
+    --sidebar-ring: 150 65% 45%;
+  }
+
+  .dark {
+    --background: 150 20% 8%;
+    --foreground: 0 0% 98%;
+    --card: 150 15% 12%;
+    --card-foreground: 0 0% 98%;
+    --popover: 150 15% 12%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 150 60% 50%;
+    --primary-foreground: 150 20% 8%;
+    --secondary: 150 15% 18%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 150 15% 18%;
+    --muted-foreground: 150 10% 65%;
+    --accent: 38 85% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 15% 20%;
+    --input: 150 15% 20%;
+    --ring: 150 60% 50%;
+    --sidebar-background: 150 20% 8%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 150 60% 50%;
+    --sidebar-primary-foreground: 150 20% 8%;
+    --sidebar-accent: 150 15% 18%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 150 15% 20%;
+    --sidebar-ring: 150 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
